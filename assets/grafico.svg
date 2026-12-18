@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="640" viewBox="0 0 880 640" role="img" aria-label="Local Group neighbourhood rings">
+<rect width="880" height="640" fill="#0d0a1a"/>
+<text x="48" y="40" fill="#ede9fe" font-family="system-ui,sans-serif" font-size="22" font-weight="bold">ARA 1477 · Local Group Atlas — neighbourhood rings</text>
+<text x="48" y="62" fill="#a79fd0" font-family="system-ui,sans-serif" font-size="13">Approximate catalogue · 2026-12-18 · rings = distance from the Milky Way · dot size = diameter · magenta = approaching</text>
+<g font-family="system-ui,sans-serif">
+<circle cx="400" cy="330" r="43.4" fill="none" stroke="#4c3a7d" stroke-width="1" stroke-dasharray="4 6"/><text x="406" y="281.6" fill="#8f86c4" font-size="12">0.5 Mly</text>
+<circle cx="400" cy="330" r="86.9" fill="none" stroke="#4c3a7d" stroke-width="1" stroke-dasharray="4 6"/><text x="406" y="238.1" fill="#8f86c4" font-size="12">1.0 Mly</text>
+<circle cx="400" cy="330" r="130.3" fill="none" stroke="#4c3a7d" stroke-width="1" stroke-dasharray="4 6"/><text x="406" y="194.7" fill="#8f86c4" font-size="12">1.5 Mly</text>
+<circle cx="400" cy="330" r="173.8" fill="none" stroke="#4c3a7d" stroke-width="1" stroke-dasharray="4 6"/><text x="406" y="151.3" fill="#8f86c4" font-size="12">2.0 Mly</text>
+<circle cx="400" cy="330" r="217.2" fill="none" stroke="#4c3a7d" stroke-width="1" stroke-dasharray="4 6"/><text x="406" y="107.8" fill="#8f86c4" font-size="12">2.5 Mly</text>
+<circle cx="400" cy="330" r="260.6" fill="none" stroke="#4c3a7d" stroke-width="1" stroke-dasharray="4 6"/><text x="406" y="64.4" fill="#8f86c4" font-size="12">3.0 Mly</text>
+<circle cx="400.0" cy="330.0" r="17.0" fill="#c4b5fd" stroke="#a78bfa" stroke-width="1.6"/>
+<text x="422.0" y="334.0" fill="#ddd6fe" font-size="13" font-weight="bold">MW</text>
+<circle cx="386.6" cy="334.5" r="9.2" fill="#c4b5fd" stroke="#a78bfa" stroke-width="1.6"/>
+<text x="400.7" y="338.5" fill="#ddd6fe" font-size="13" font-weight="bold">LMC</text>
+<circle cx="408.7" cy="314.4" r="7.8" fill="#c4b5fd" stroke="#a78bfa" stroke-width="1.6"/>
+<text x="421.5" y="318.4" fill="#ddd6fe" font-size="13" font-weight="bold">SMC</text>
+<circle cx="409.3" cy="368.9" r="6.3" fill="#c4b5fd" stroke="#a78bfa" stroke-width="1.6"/>
+
+<circle cx="341.0" cy="290.1" r="6.3" fill="#c4b5fd" stroke="#a78bfa" stroke-width="1.6"/>
+
+<circle cx="540.1" cy="309.2" r="7.8" fill="#f0abfc" stroke="#e879f9" stroke-width="1.6"/>
+<text x="552.9" y="313.2" fill="#ddd6fe" font-size="13" font-weight="bold">NGC6822</text>
+<circle cx="286.2" cy="470.3" r="6.8" fill="#f0abfc" stroke="#e879f9" stroke-width="1.6"/>
+
+<circle cx="388.5" cy="139.2" r="7.3" fill="#f0abfc" stroke="#e879f9" stroke-width="1.6"/>
+
+<circle cx="548.6" cy="473.8" r="8.5" fill="#f0abfc" stroke="#e879f9" stroke-width="1.6"/>
+<text x="562.0" y="477.8" fill="#ddd6fe" font-size="13" font-weight="bold">IC1613</text>
+<circle cx="183.8" cy="324.1" r="7.7" fill="#f0abfc" stroke="#e879f9" stroke-width="1.6"/>
+
+<circle cx="566.5" cy="185.6" r="19.0" fill="#f0abfc" stroke="#e879f9" stroke-width="1.6"/>
+<text x="590.5" y="189.6" fill="#ddd6fe" font-size="13" font-weight="bold">M31</text>
+<circle cx="374.3" cy="552.7" r="8.0" fill="#f0abfc" stroke="#e879f9" stroke-width="1.6"/>
+<text x="387.3" y="556.7" fill="#ddd6fe" font-size="13" font-weight="bold">NGC147</text>
+<circle cx="263.0" cy="140.7" r="9.7" fill="#f0abfc" stroke="#e879f9" stroke-width="1.6"/>
+<text x="277.6" y="144.7" fill="#ddd6fe" font-size="13" font-weight="bold">M110</text>
+<circle cx="632.3" cy="377.7" r="14.3" fill="#f0abfc" stroke="#e879f9" stroke-width="1.6"/>
+<text x="651.6" y="381.7" fill="#ddd6fe" font-size="13" font-weight="bold">M33</text>
+<circle cx="173.4" cy="465.6" r="8.0" fill="#f0abfc" stroke="#e879f9" stroke-width="1.6"/>
+<text x="186.4" y="469.6" fill="#ddd6fe" font-size="13" font-weight="bold">WLM</text>
+<text x="334" y="366" fill="#8f86c4" font-size="12">You are here — MW</text>
+<text x="48" y="616" fill="#8f86c4" font-size="12">Nearest neighbour LMC · largest M31 · 10 approaching · values are rounded approximations</text>
+</g>
+</svg>

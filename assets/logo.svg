@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="ARA 1477 Local Group Atlas logo">
+<rect width="256" height="256" rx="48" fill="#0d0a1a"/>
+<circle cx="128" cy="128" r="17" fill="none" stroke="#4c3a7d" stroke-dasharray="4 6"/>
+<circle cx="128" cy="128" r="34" fill="none" stroke="#4c3a7d" stroke-dasharray="4 6"/>
+<circle cx="128" cy="128" r="51" fill="none" stroke="#4c3a7d" stroke-dasharray="4 6"/>
+<circle cx="128" cy="128" r="68" fill="none" stroke="#4c3a7d" stroke-dasharray="4 6"/>
+<circle cx="128" cy="128" r="85" fill="none" stroke="#4c3a7d" stroke-dasharray="4 6"/>
+<circle cx="128" cy="128" r="102" fill="none" stroke="#4c3a7d" stroke-dasharray="4 6"/>
+<circle cx="128.0" cy="128.0" r="13.5" fill="#c4b5fd" stroke="#a78bfa" stroke-width="1.6"/>
+<circle cx="122.7" cy="129.8" r="7.2" fill="#c4b5fd" stroke="#a78bfa" stroke-width="1.6"/>
+<circle cx="131.4" cy="121.9" r="6.1" fill="#c4b5fd" stroke="#a78bfa" stroke-width="1.6"/>
+<circle cx="131.6" cy="143.2" r="4.9" fill="#c4b5fd" stroke="#a78bfa" stroke-width="1.6"/>
+<circle cx="104.9" cy="112.4" r="4.9" fill="#c4b5fd" stroke="#a78bfa" stroke-width="1.6"/>
+<circle cx="182.8" cy="119.8" r="6.1" fill="#f0abfc" stroke="#a78bfa" stroke-width="1.6"/>
+<circle cx="83.4" cy="182.9" r="5.4" fill="#f0abfc" stroke="#a78bfa" stroke-width="1.6"/>
+<circle cx="123.5" cy="53.3" r="5.7" fill="#f0abfc" stroke="#a78bfa" stroke-width="1.6"/>
+<circle cx="186.1" cy="184.3" r="6.7" fill="#f0abfc" stroke="#a78bfa" stroke-width="1.6"/>
+<circle cx="43.4" cy="125.7" r="6.0" fill="#f0abfc" stroke="#a78bfa" stroke-width="1.6"/>
+<circle cx="193.2" cy="71.5" r="15.0" fill="#f0abfc" stroke="#a78bfa" stroke-width="1.6"/>
+<circle cx="117.9" cy="215.1" r="6.3" fill="#f0abfc" stroke="#a78bfa" stroke-width="1.6"/>
+<circle cx="74.4" cy="53.9" r="7.6" fill="#f0abfc" stroke="#a78bfa" stroke-width="1.6"/>
+<circle cx="218.9" cy="146.7" r="11.3" fill="#f0abfc" stroke="#a78bfa" stroke-width="1.6"/>
+<circle cx="39.3" cy="181.1" r="6.3" fill="#f0abfc" stroke="#a78bfa" stroke-width="1.6"/>
+<text x="128" y="240" fill="#ede9fe" font-family="system-ui,sans-serif" font-size="17" font-weight="bold" text-anchor="middle">ARA 1477</text>
+</svg>
