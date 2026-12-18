@@ -1,0 +1,14 @@
+{
+  "maxDistanceMly": 3.2,
+  "referenceDiameterKly": 100,
+  "galaxies": [
+    { "id": "MW", "name": "Milky Way", "type": "SBbc barred spiral", "distanceMly": 0, "apparentMagnitude": -6.5, "diameterKly": 100, "radialVelocityKmS": 0 },
+    { "id": "LMC", "name": "Large Magellanic Cloud", "type": "SBm irregular", "distanceMly": 0.163, "apparentMagnitude": 0.9, "diameterKly": 14, "radialVelocityKmS": 278 },
+    { "id": "SMC", "name": "Small Magellanic Cloud", "type": "SBm irregular", "distanceMly": 0.206, "apparentMagnitude": 2.7, "diameterKly": 7, "radialVelocityKmS": 158 },
+    { "id": "NGC6822", "name": "Barnard's Galaxy (NGC 6822)", "type": "IB irregular", "distanceMly": 1.63, "apparentMagnitude": 9.3, "diameterKly": 7, "radialVelocityKmS": -57 },
+    { "id": "IC1613", "name": "IC 1613", "type": "IB irregular", "distanceMly": 2.38, "apparentMagnitude": 9.2, "diameterKly": 10, "radialVelocityKmS": -234 },
+    { "id": "M31", "name": "Andromeda (M31)", "type": "SA(s)b spiral", "distanceMly": 2.537, "apparentMagnitude": 3.44, "diameterKly": 152, "radialVelocityKmS": -301 },
+    { "id": "M33", "name": "Triangulum (M33)", "type": "SA(s)cd spiral", "distanceMly": 2.73, "apparentMagnitude": 5.72, "diameterKly": 61, "radialVelocityKmS": -179 },
+    { "id": "WLM", "name": "Wolf-Lundmark-Melotte (WLM)", "type": "IB irregular", "distanceMly": 3.04, "apparentMagnitude": 11.0, "diameterKly": 8, "radialVelocityKmS": -122 }
+  ]
+}
